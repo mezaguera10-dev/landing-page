@@ -6,6 +6,7 @@
   box-sizing: border-box;
   font-family: "Poppins", sans-serif;
 }
+
 body {
   background-color: rgb(243, 168, 168);
 }
@@ -53,8 +54,9 @@ a {
 #point {
   color: deepskyblue;
 }
+
 #bleu {
-  color: rgb(168, 233, 255);
+  color: #425B9A;
 }
 
 #hero {
@@ -65,6 +67,7 @@ a {
   position: relative;
   gap: 20px;
 }
+
 #img1 {
   background-color: blue;
   width: 400px;
@@ -75,6 +78,7 @@ a {
   border: solid 5px white;
   border-radius: 20px;
 }
+
 #img2 {
   background-color: aliceblue;
   width: 400px;
@@ -109,12 +113,14 @@ h1 {
   margin: 2rem;
   color: rgb(168, 233, 255);
 }
+
 #box {
   display: flex;
   justify-content: space-evenly;
   background-color: aliceblue;
   padding: 50px;
 }
+
 #image {
   width: 90%;
   height: 500px;
@@ -126,6 +132,7 @@ h1 {
   background-color: aliceblue;
   padding: 20px;
 }
+
 #card #image img {
   object-fit: cover;
   height: 100%;
@@ -140,6 +147,7 @@ h1 {
   text-align: center;
   transition: 0.5s;
 }
+
 #btn {
   display: flex;
   justify-content: space-evenly;
@@ -151,6 +159,7 @@ h1 {
   background-repeat: no-repeat;
   background-size: cover;
 }
+
 #b1,
 #b2 {
   font-size: large;
@@ -167,6 +176,7 @@ h1 {
   background-color: deepskyblue;
   transition: 0.5s;
 }
+
 #box #card #image:hover #des {
   transform: translateY(-200px);
 }
@@ -176,9 +186,11 @@ h1 {
   color: black;
   font-size: medium;
 }
+
 #c1 {
   font-size: large;
 }
+
 #cont {
   margin: 2rem;
   color: rgb(168, 233, 255);
@@ -189,6 +201,7 @@ footer {
   text-align: center;
   background-color: lightcoral;
 }
+
 i {
   font-size: xx-large;
   padding: 20px;
@@ -196,6 +209,7 @@ i {
 
 /* MOBILE : 600px maximum */
 @media (max-width: 600px) {
+
   #navbar,
   #menu {
     flex-direction: column;
