@@ -1,0 +1,249 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap");
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: rgb(243, 168, 168);
+}
+
+/* :root {
+*/
+
+#navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2rem;
+  background-color: lightcoral;
+  color: aliceblue;
+}
+
+#menu {
+  display: flex;
+  gap: 3rem;
+  list-style: none;
+  font-weight: normal;
+  color: rgb(247, 245, 245);
+}
+
+#h,
+#a,
+#c {
+  padding: 1rem;
+  border-radius: 1rem;
+  transition: 0.5s;
+}
+
+#h:hover,
+#a:hover,
+#c:hover {
+  background-color: deepskyblue;
+  color: aliceblue;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+#point {
+  color: deepskyblue;
+}
+
+#bleu {
+  color: #425B9A;
+}
+
+#hero {
+  display: flex;
+  justify-content: space-evenly;
+  flex-wrap: wrap;
+  margin: 10rem;
+  position: relative;
+  gap: 20px;
+}
+
+#img1 {
+  background-color: blue;
+  width: 400px;
+  height: 400px;
+  background-image: url(./src/fonts/image/sectionhero.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  border: solid 5px white;
+  border-radius: 20px;
+}
+
+#img2 {
+  background-color: aliceblue;
+  width: 400px;
+  height: 400px;
+  position: absolute;
+  top: 300px;
+  left: 250px;
+  background-image: url(./src/fonts/image/sectionheroo.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  border: solid 5px white;
+  border-radius: 20px;
+}
+
+#para {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  width: 700px;
+  gap: 20px;
+  margin-top: 100px;
+}
+
+p,
+h1 {
+  font-size: x-large;
+  color: rgb(247, 241, 241);
+}
+
+#about {
+  margin: 2rem;
+  color: rgb(168, 233, 255);
+}
+
+#box {
+  display: flex;
+  justify-content: space-evenly;
+  background-color: aliceblue;
+  padding: 50px;
+}
+
+#image {
+  width: 90%;
+  height: 500px;
+  border-radius: 1rem;
+  box-shadow: 5px 5px 30px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  position: relative;
+  cursor: pointer;
+  background-color: aliceblue;
+  padding: 20px;
+}
+
+#card #image img {
+  object-fit: cover;
+  height: 100%;
+  width: 100%;
+  border-radius: 1rem;
+  transition: 0.5s;
+}
+
+#box #card #image #des {
+  transform: translateY(1000px);
+  background-color: #fff;
+  text-align: center;
+  transition: 0.5s;
+}
+
+#btn {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  gap: 20px;
+  margin-top: 20px;
+  padding: 20px;
+  margin: 0 auto;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+#b1,
+#b2 {
+  font-size: large;
+  font-weight: bold;
+  background-color: lightcoral;
+  border: #fff;
+  border-radius: 2rem;
+  color: #fff;
+  padding: 20px;
+}
+
+#b1:hover,
+#b2:hover {
+  background-color: deepskyblue;
+  transition: 0.5s;
+}
+
+#box #card #image:hover #des {
+  transform: translateY(-200px);
+}
+
+#p1,
+#c1 {
+  color: black;
+  font-size: medium;
+}
+
+#c1 {
+  font-size: large;
+}
+
+#cont {
+  margin: 2rem;
+  color: rgb(168, 233, 255);
+}
+
+footer {
+  padding: 40px;
+  text-align: center;
+  background-color: lightcoral;
+}
+
+i {
+  font-size: xx-large;
+  padding: 20px;
+}
+
+/* MOBILE : 600px maximum */
+@media (max-width: 600px) {
+
+  #navbar,
+  #menu {
+    flex-direction: column;
+    gap: 0.5rem;
+    text-align: center;
+  }
+
+  #navbar {
+    padding: 1rem;
+  }
+
+  h1 {
+    font-size: 1rem;
+  }
+}
+
+/* TABLETTE : 601px à 1023px */
+@media (min-width: 601px) and (max-width: 1023px) {
+  h1 {
+    font-size: 1.5rem;
+  }
+
+  #menu {
+    gap: 1rem;
+  }
+
+  #navbar {
+    padding: 1.5rem;
+  }
+}
+
+/* GRAND ÉCRAN : 1024px et plus */
+@media (min-width: 1024px) {
+  h1 {
+    font-size: 2rem;
+  }
+}
